@@ -1,0 +1,12 @@
+{
+  "title": "Code for: Cropland greenness diverges across the Syria-Turkey border since the mid-2010s: a rain-adjusted cross-border comparison",
+  "upload_type": "software",
+  "description": "Python scripts to download and process MODIS NDVI, ESA CCI land cover, CHIRPS/IMERG/ERA5-Land precipitation, GHCN-Daily, VIIRS night lights and UCDP GED, and to reproduce the analyses and figures of the accompanying paper.",
+  "creators": [
+    {"name": "Ghamari, Khabat", "affiliation": "Kurdistan Provincial Meteorological Office, Iran Meteorological Organization, Sanandaj, Iran"},
+    {"name": "Seyedzahedi, Asrin", "affiliation": "Physics Department, University of Kurdistan, Sanandaj, Iran"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["remote sensing", "NDVI", "MODIS", "Syria", "Turkey", "cropland", "rainfall adjustment"]
+}

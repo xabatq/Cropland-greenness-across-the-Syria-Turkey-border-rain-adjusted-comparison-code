@@ -121,5 +121,3 @@ We thank the organisations that provide data freely: NASA LP DAAC and Earthdata 
 ## License
 
 Code: MIT (see `LICENSE`). Data remain under their providers' licences.
-# Cropland-greenness-across-the-Syria-Turkey-border-rain-adjusted-comparison-code
-The scripts download and process MODIS NDVI, ESA CCI land cover, three precipitation products (CHIRPS, IMERG, ERA5-Land), GHCN-Daily stations, VIIRS night lights and UCDP conflict events, run the border-discontinuity-style comparison and robustness tests, and produce all figures of the paper.

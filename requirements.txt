@@ -1,0 +1,14 @@
+# Tested with Python 3.8 (Windows). Newer versions should work.
+numpy
+pandas
+scipy
+xarray
+netCDF4
+dask
+matplotlib
+basemap          # maps (cartopy is not used)
+regionmask       # country masks (Natural Earth borders)
+earthaccess      # NASA Earthdata downloads (MODIS, IMERG, VIIRS)
+cdsapi           # Copernicus CDS (ERA5-Land)
+pyhdf            # reading MODIS HDF4 files (alternatively GDAL)
+h5py             # optional: fallback reader for IMERG / VIIRS

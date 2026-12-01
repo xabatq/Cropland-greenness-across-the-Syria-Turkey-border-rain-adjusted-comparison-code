@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below (and the associated paper)."
+title: "Code for: Cropland greenness diverges across the Syria-Turkey border since the mid-2010s: a rain-adjusted cross-border comparison"
+type: software
+authors:
+  - family-names: Ghamari
+    given-names: Khabat
+    email: ghamari.kh@ut.ac.ir
+    affiliation: "Kurdistan Provincial Meteorological Office, Iran Meteorological Organization, Sanandaj, Iran"
+  - family-names: Seyedzahedi
+    given-names: Asrin
+    affiliation: "Physics Department, University of Kurdistan, Sanandaj, Iran"
+license: MIT
+repository-code: "https://github.com/YOUR-USERNAME/YOUR-REPO"
+# doi: "10.5281/zenodo.XXXXXXX"   # add after the first Zenodo release
+version: "1.0.0"
+date-released: "2026-12-01"
+keywords:
+  - remote sensing
+  - NDVI
+  - MODIS
+  - Syria
+  - Turkey
+  - cropland
+  - rainfall adjustment
