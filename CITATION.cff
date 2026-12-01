@@ -12,7 +12,7 @@ authors:
     affiliation: "Physics Department, University of Kurdistan, Sanandaj, Iran"
 license: MIT
 repository-code: "https://github.com/YOUR-USERNAME/YOUR-REPO"
-# doi: "10.5281/zenodo.XXXXXXX"   # add after the first Zenodo release
+# doi: "10.5281//zenodo.24727387"   # add after the first Zenodo release
 version: "1.0.0"
 date-released: "2026-12-01"
 keywords:
